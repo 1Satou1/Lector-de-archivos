@@ -1,0 +1,2 @@
+Numero de lineas. 2
+Numero de palabras. 8
